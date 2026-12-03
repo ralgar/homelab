@@ -31,7 +31,4 @@ spec:
     crds: Create
   upgrade:
     crds: CreateReplace
-  values:
-    relatedImages:
-      postgres_14:
-        image: registry.developers.crunchydata.com/crunchydata/crunchy-postgres:ubi8-14.11-0
+  values: {}

@@ -22,7 +22,6 @@ spec:
       APP: forgejo
       BACKUPS__S3_BUCKET: cluster-backups-4265
       BACKUPS__S3_ENDPOINT: s3.us-west-004.backblazeb2.com
-      POSTGRES__VERSION: "16"
       VOLSYNC__CAPACITY: 50Gi
   patches:
     - patch: |-
