@@ -53,7 +53,7 @@ spec:
             readOnlyRootFilesystem: false
       containers:
         - name: hass
-          image: ghcr.io/home-operations/home-assistant:2026.10.4@sha256:81271a8bbe2a6019659e9d5cde98b884dd0d67fad6819bb4ab177dceb0c1c5e1
+          image: ghcr.io/home-operations/home-assistant:2026.12.0@sha256:e637c3bf473647e851fbd6e59bb8600e80db2ebf09cc00769f5f789fa093020b
           imagePullPolicy: IfNotPresent
           ports:
             - name: hass-http
