@@ -26,6 +26,8 @@ sonarr:
         reset_unmatched_scores:
           enabled: true
       - trash_id: 20e0fc959f1f1704bed501f23bdae76f  # [Anime] Remux-1080p
+        quality_definition:
+          type: anime
         min_format_score: 2000   # Reject anything that isn't Dual Audio or Dub Only
         reset_unmatched_scores:
           enabled: true
