@@ -15,7 +15,7 @@ spec:
   interval: 5m
   chart:
     spec:
-      version: "94.4.1"
+      version: "94.4.2"
       chart: kube-prometheus-stack
       sourceRef:
         kind: HelmRepository
