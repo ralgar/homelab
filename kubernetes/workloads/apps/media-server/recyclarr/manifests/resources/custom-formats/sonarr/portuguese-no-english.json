@@ -1,0 +1,21 @@
+{
+  "trash_id": "custom-portuguese-no-english",
+  "name": "Language: Portuguese (No English)",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Portuguese",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": true,
+      "fields": { "value": 18 }
+    },
+    {
+      "name": "Not English",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": { "value": 1 }
+    }
+  ]
+}

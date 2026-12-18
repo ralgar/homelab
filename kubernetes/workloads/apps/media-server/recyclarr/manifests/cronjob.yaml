@@ -42,6 +42,11 @@ spec:
                 - name: configmap
                   mountPath: /config/recyclarr.yml
                   subPath: recyclarr.yml
+                - name: configmap
+                  mountPath: /config/settings.yml
+                  subPath: settings.yml
+                - name: custom-formats-sonarr
+                  mountPath: /custom-formats/sonarr
                 - name: tmp
                   mountPath: /tmp
               resources:
@@ -62,5 +67,8 @@ spec:
             - name: configmap
               configMap:
                 name: recyclarr-config
+            - name: custom-formats-sonarr
+              configMap:
+                name: recyclarr-custom-formats-sonarr
             - name: tmp
               emptyDir: {}

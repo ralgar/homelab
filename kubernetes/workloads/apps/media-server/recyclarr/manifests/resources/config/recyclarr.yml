@@ -50,3 +50,16 @@ sonarr:
         assign_scores_to:
           - trash_id: 20e0fc959f1f1704bed501f23bdae76f  # [Anime] Remux-1080p
             score: 2000
+      - # [Anime] Ignore Bad Dual Groups
+        trash_ids:
+          - 32b367365729d530ca1c124a0b180c64
+        assign_scores_to:
+          - trash_id: 20e0fc959f1f1704bed501f23bdae76f  # [Anime] Remux-1080p
+            score: -10000
+      - # [Anime] Portuguese without English
+        trash_ids:
+          - custom-portuguese-no-english
+          - custom-portuguese-br-no-english
+        assign_scores_to:
+          - trash_id: 20e0fc959f1f1704bed501f23bdae76f  # [Anime] Remux-1080p
+            score: -10000
