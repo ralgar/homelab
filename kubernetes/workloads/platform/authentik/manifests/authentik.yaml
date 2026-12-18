@@ -20,7 +20,7 @@ spec:
   interval: 5m
   chart:
     spec:
-      version: "2026.8.7"
+      version: "2026.11.1"
       chart: authentik
       sourceRef:
         kind: HelmRepository
