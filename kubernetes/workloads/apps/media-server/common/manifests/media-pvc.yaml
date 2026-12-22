@@ -11,4 +11,4 @@ spec:
   storageClassName: general-shared
   resources:
     requests:
-      storage: 2Ti
+      storage: 4Ti
